@@ -1,0 +1,378 @@
+:root
+{
+    --black: #000000;
+    --white: #FFFFFF;
+    --gold: #d4ab4f;
+    --gray: #808080;
+}
+/*Valores Generales*/
+*
+{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+/*Cabecera*/
+.cabecera
+{
+    width: 100%;
+    background-color: var(--black);
+    display: flex;
+    justify-content: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.contenedor-cabecera
+{
+    width: 60%;
+    min-width: 320px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo a
+{
+    color: var(--gold);
+    font-size: 2rem;
+    font-weight: bold;
+    line-height: 80px;
+    display: flex;
+    align-items: center;
+}
+.logo a img
+{
+    height: 80px;
+}
+.navegacion a
+{
+    color: var(--white);
+    font-size: 1.2rem;
+    line-height: 80px;
+    margin-left: 2rem;
+}
+.ctaContacto 
+{
+    background-color: var(--gold);
+    color: var(--black)!important;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.fa-bars
+{
+    display: none;
+}
+@media screen and (width<1510px)
+{
+    .contenedor-cabecera
+    {
+        width: 80%;
+    }
+    .navegacion
+    {
+        position: absolute;
+        background-color: var(--black);
+        top: 100%;
+        left: 100%;
+        width: 100%;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        transition: all 0.3s ease;
+    }
+    .fa-bars
+    {
+        color: var(--white);
+    }
+    .fa-bars
+    {
+        display: block;
+        font-size: 1.5rem;
+    }
+    .mostrar
+    {
+        left: 0;
+    }
+}
+/*Principal*/
+.principal
+{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/*Sections*/
+/*Hero*/
+.hero
+{
+    width: 100%;
+    height: 100vh;
+    background: url(../images/propiedad1.webp) no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+.hero_background_color
+{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0.8), rgba(58, 58, 58, 0.5));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+}
+.contenido-hero
+{
+    width: 50%;
+    min-width: 320px;
+}
+.contenido-hero h2
+{
+    font-size: clamp(3rem, 6vw, 5rem);
+    margin-bottom: 1rem;
+}
+.contenido-hero h2 span
+{
+    color: var(--gold);
+}
+.contenido-hero p
+{
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+.ctaButtons
+{
+    width: 100%;
+    min-width: 320px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+.ctaButtons .btn_verMas, .ctaButtons .btn_asesor
+{
+    background-color: var(--gold);
+    color: var(--black);
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    margin: 0.5rem;
+    width: 200px;
+}
+.ctaButtons .btn_asesor
+{
+    background: transparent;
+    color: var(--gold);
+    border-left: 3px solid var(--gold);
+    border-bottom: 3px solid var(--gold);
+    border-top: .5px solid var(--gold);
+    border-right: .5px solid var(--gold);
+}
+/*Elegirnos*/
+.elegirnos
+{
+    width: 100%;
+    background-color: var(--black);
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+}
+.contenido-elegirnos
+{
+    width: 60%;
+    min-width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.contenido-elegirnos h2
+{
+    color: var(--white);
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 1rem;
+}
+.contenido-elegirnos p
+{
+    color: var(--gray);
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    line-height: 1.5;
+}
+.iconos-elegirnos
+{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.icono 
+{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1rem 0;
+}
+.icono i
+{
+    color: var(--gold);
+    font-size: 3rem;
+    margin-bottom: 1rem;
+
+}
+.icono h3
+{
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+.icono p
+{
+    color: var(--gray);
+    font-size: 1rem;
+    text-align: center;
+    line-height: 1.5;
+}
+/*Propiedades*/
+.propiedades
+{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 0;
+    background-color: var(--white);
+}
+.propiedades_header
+{
+    width: 60%;
+    min-width: 320px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.propiedades_header-titulo h2
+{
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 1rem;
+}
+.propiedades_header-titulo p
+{
+    font-size: 1.2rem;
+    color: var(--gray);
+    line-height: 1.5;
+}
+.propiedades_header a
+{
+    background-color: var(--gold);
+    color: var(--black);
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    font-weight: bold;
+    height: fit-content;
+    align-self: center;
+}
+.lista_propiedades
+{
+    width: 60%;
+    min-width: 320px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+.propiedad
+{
+    width: 300px;
+    margin: 10px;
+    background-color: var(--gray);
+    box-shadow:  
+    20px 20px 60px #d9d9d9,
+    -20px -20px 60px #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    border: solid 1px var(--gray);
+}
+.propiedad_imagen
+{
+    width: 100%;
+    height: 200px;
+    position: relative;
+}
+.propiedad_imagen .imagen
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.destacada
+{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: var(--gold);
+    color: var(--black);
+    padding: 0.3rem 0.8rem;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+.detalles_propiedad
+{
+    padding: 1rem;
+    background-color: var(--white);
+}
+.ubicacion
+{
+    display: flex;
+    align-items: center;
+    color: var(--gray);
+    margin-bottom: 0.5rem;
+}
+.titulo_propiedad
+{
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.precio
+{
+    font-size: 1.5rem;
+    color: var(--gold);
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.caracteristicas_propiedad
+{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+.caracteristica
+{
+    display: flex;
+    align-items: center;
+    color: var(--gray);
+}
+.verMas_propiedad
+{
+    display: inline-block;
+    text-align: center;
+    background-color: var(--gold);
+    color: var(--black);
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    width: 100%;
+}
